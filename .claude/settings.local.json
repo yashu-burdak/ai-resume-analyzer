@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -nP -iTCP:8000 -sTCP:LISTEN)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(awk '$4==\"cwd\"{print $NF}')",
+      "Bash(lsof -nP -iTCP:8000 -sTCP:LISTEN -t)",
+      "Bash(xargs -r kill)",
+      "Bash(gh auth *)",
+      "Read(//Users/yashuburdak/Desktop/autonomous-agent/**)",
+      "Bash(git -C /Users/yashuburdak/Desktop/autonomous-agent status --ignored)",
+      "Bash(docker --version)",
+      "Bash(docker compose *)",
+      "Bash(npm --version)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Applications/Docker.app/**)",
+      "Bash(open -a Docker)",
+      "Bash(export PATH=\"/Applications/Docker.app/Contents/Resources/bin:$PATH\")",
+      "Bash(docker info *)",
+      "Bash(break)",
+      "Bash(env)",
+      "WebSearch",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
